@@ -1,134 +1,179 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>نفير منى الحلاوين</title>
-<meta name="description" content="نفير أبناء قرية منى الحلاوين لبناء المدرسة الثانوية: المساهمون والحسابات والتنوير الأسبوعي.">
+<meta name="description" content="نفير أبناء منى الحلاوين بولاية الجزيرة لبناء المدرسة الثانوية: المساهمون والحسابات والتنوير الأسبوعي.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<meta name="theme-color" content="#0e5a3c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 60 60'%3E%3Crect x='-6' y='-6' width='60' height='60' rx='13' fill='%230e5a3c'/%3E%3Cpath d='M24 2 42 13v14c-7 0-13 1-18 5-5-4-11-5-18-5V13z' fill='%23fff'/%3E%3Cpath d='M20 30V20a4 4 0 0 1 8 0v10l-4 2z' fill='%230e5a3c'/%3E%3Cpath d='M24 46c-5-5-12-6-20-6V29c9 0 16 1 20 6 4-5 11-6 20-6v11c-8 0-15 1-20 6z' fill='%23f6cf4a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1d22);--ink:light-dark(#14252a,#eef4f4);--soft:light-dark(#4b5f65,#a9bdc1);--line:light-dark(#d5dfe0,#29434a);--gate:#124652;--brick:#a5402b;--brickink:light-dark(#97341f,#f0a08c);--sun:#f0bd3e;--pale:light-dark(#e6f0f0,#132c33)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1a14);--ink:light-dark(#16241d,#eff6f1);--soft:light-dark(#50635a,#a9beb3);--line:light-dark(#d6e0da,#264237);
+--crop:#0e5a3c;--leaf:#2c8a57;--nile:light-dark(#0f7fae,#5cc3e8);--water:#2ba6d4;--clay:#33251d;--sun:#f6cf4a;--mist:light-dark(#e9f3ec,#12291f);--card:light-dark(#fff,#142e23);
+--sky1:light-dark(#9fd8ea,#0a2a3c);--sky2:light-dark(#fff3cf,#2b5a5c);--orb:light-dark(#ffd75e,#f3efd8);--far:light-dark(#8cc3a2,#174a38);--sand:light-dark(#e3c79c,#5d4a36);--walk:light-dark(#f3e2c2,#7a644b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
-h1,h2{font-family:"Aref Ruqaa","IBM Plex Sans Arabic",serif;line-height:1.3;margin:0;text-wrap:balance}
-h1{font-size:clamp(36px,5.4vw,58px)}h2{font-size:clamp(29px,3.6vw,40px)}h3{margin:0;font-size:19px;line-height:1.5}p{margin:0;max-width:62ch}
-img{display:block;max-width:100%}a{color:inherit}
-:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.band{padding:clamp(32px,5vw,64px) max(16px,calc((100% - 1200px)/2),4vw)}
-header{background:var(--gate);color:#fff;padding-block:10px!important;display:flex;gap:6px 28px;align-items:center;flex-wrap:wrap}
-.brand{font:700 25px/1.6 "Aref Ruqaa",serif;text-decoration:none}
-nav{display:flex;overflow-x:auto;gap:4px;flex:0 1 auto;scrollbar-width:none}
-nav a{flex:none;padding:9px 11px;text-decoration:none;border-bottom:3px solid transparent}nav a[aria-current]{border-color:var(--sun);font-weight:700}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 22px;background:var(--sun);color:#2b2003;font:700 16px/1.5 inherit;font-family:inherit;border:0;border-radius:4px;text-decoration:none;cursor:pointer}
-.ghost{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-[data-view][hidden]{display:none}
-.hero{display:grid;grid-template-columns:1.05fr 1fr;background:var(--gate);color:#fff}
-.hero>div:first-child{padding:clamp(28px,5vw,76px) max(16px,4vw);padding-inline-start:max(16px,calc((100vw - 1200px)/2),4vw);display:grid;gap:22px;align-content:center;background:repeating-linear-gradient(45deg,#ffffff0d 0 2px,transparent 2px 44px),repeating-linear-gradient(-45deg,#ffffff0d 0 2px,transparent 2px 44px)}
-.hero p{font-size:18px}.slides{position:relative;height:clamp(420px,48vw,620px);overflow:hidden;background:#0c333d}
-.slides img{position:absolute;inset:0;height:100%!important;max-height:none!important;opacity:0;transition:opacity .9s}.slides img.on{opacity:1}
-.ctl{position:absolute;inset:auto 0 0;display:flex;align-items:center;gap:0;padding:26px 12px 6px;background:linear-gradient(transparent,#06191ecc);color:#fff}
-.ctl span{flex:1;font-weight:500;padding-inline-start:4px}.ctl button{width:26px;height:44px;border:0;background:none;color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
-.ctl button::before{content:"";width:11px;height:11px;border:2px solid #fff;border-radius:50%}.ctl button[aria-current]::before{background:var(--sun);border-color:var(--sun)}
-.ctl #pp{width:auto;padding:0 10px;font:500 14px inherit;font-family:inherit}.ctl #pp::before{content:none}
-@media(prefers-reduced-motion:reduce){.slides img{transition:none}}
-.hero img{width:100%;height:100%;max-height:620px;object-fit:cover;object-position:50% 62%}
-.head{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:end;margin-bottom:24px}.head p{color:var(--soft)}
-.wall{display:flex;flex-wrap:wrap;gap:6px;background:light-dark(#c9cfcd,#33474c);padding:6px}
-.wall>*{flex:1 1 auto;padding:7px 12px;min-height:54px;font-size:14px;line-height:1.4;border-radius:2px;display:grid;align-content:center;text-decoration:none;background:light-dark(#fff,#16343c);color:var(--ink)}
-.wall .paid{background:var(--brick);color:#fff}.wall .part{background:linear-gradient(var(--brick),var(--brick)) right bottom/var(--w) 8px no-repeat,light-dark(#fff,#16343c);padding-bottom:13px}.wall b{font-weight:500}.wall .free{background:none;border:2px dashed light-dark(#71807f,#7f979c);min-width:54px;place-items:center}
-.wall .call{background:var(--sun);border:0;color:#2b2003;font-weight:700}
-.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:15px}.key i{display:inline-block;width:26px;height:14px;margin-inline-end:7px;vertical-align:-1px;border:1px solid var(--soft)}
-.bars{display:grid;gap:22px}.bar{display:grid;grid-template-columns:150px 1fr;gap:6px 20px;align-items:center}
-.bar strong{font-size:26px;line-height:1.3}.bar small{display:block;font-size:14px;color:var(--soft);font-weight:400}
-.track{height:30px;background:light-dark(#c3d6d8,#2b4a52)}.track i{display:block;height:100%;background:var(--brick)}
-.bar span{grid-column:2}
-.pale{background:var(--pale)}.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
-.news{display:grid;grid-template-columns:repeat(6,1fr);gap:32px 22px}.news article{grid-column:span 2}.news article:nth-child(-n+2){grid-column:span 3}
-.news img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:12px}.news p{color:var(--soft)}
-.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px;align-items:end}
-label[hidden]{display:none!important}label{display:grid;gap:4px;font-weight:500;font-size:15px}
-input,select,textarea{font:16px/1.5 inherit;font-family:inherit;min-height:46px;padding:8px 12px;border:1px solid light-dark(#7b8e92,#6d878d);border-radius:4px;background:var(--bg);color:var(--ink);width:100%}
-.check{display:flex;align-items:center;gap:10px;min-height:46px}.check input{width:22px;min-height:22px;accent-color:var(--brick)}
-table{width:100%;border-collapse:collapse}th,td{text-align:start;padding:11px 8px;border-bottom:1px solid var(--line)}th{font-size:14px;color:var(--soft);font-weight:500}td:first-child{color:var(--soft)}
-.st{font-weight:700;color:var(--brickink)}.no{color:var(--soft)}
-.eg{background:var(--sun);color:#2b2003;padding:1px 8px;font-size:13px;font-weight:700;border-radius:2px}
-ol.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.steps li{padding:20px;background:var(--pale);display:grid;gap:6px;align-content:start}.steps .on{background:var(--brick);color:#fff}
-ul{margin:0;padding-inline-start:20px;display:grid;gap:8px}
-#out:not([hidden]){display:grid;gap:12px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}form .w{grid-column:1/-1}
-.blank{border-bottom:2px dotted var(--soft);display:flex;justify-content:space-between;gap:12px;padding:12px 0}.blank span{color:var(--soft)}
-footer{background:var(--gate);color:#fff;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;padding-block:32px!important}
-@media(max-width:860px){.hero{grid-template-columns:1fr}.hero img{order:-1;height:42vh;max-height:380px}.hero>div:first-child{padding-block:28px 34px}.slides{order:-1;height:42vh;min-height:290px;max-height:380px}.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr!important}.news article,.news article:nth-child(-n+2){grid-column:span 3}}
-@media(max-width:560px){.news article,.news article:nth-child(-n+2){grid-column:1/-1}.steps{grid-template-columns:1fr!important}.bar{grid-template-columns:1fr}.bar span{grid-column:1}form{grid-template-columns:1fr}.wall>*{font-size:13px;padding:6px 9px}table{font-size:14px}th,td{padding:10px 5px}header{padding-bottom:0!important}}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,.num,.brand{font-family:Alexandria,"IBM Plex Sans Arabic",sans-serif;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,5vw,54px);line-height:1.3;font-weight:800}h2{font-size:clamp(26px,3.2vw,38px);line-height:1.35;font-weight:800}h3{font-size:18px;line-height:1.5;font-weight:700}
+p{margin:0;max-width:64ch}img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px;box-shadow:0 0 0 2px var(--clay)}
+.band{padding:clamp(44px,6.5vw,88px) max(18px,calc((100% - 1200px)/2),4vw)}.mist{background:var(--mist)}.deep{background:var(--crop);color:#fff}
+.head{display:grid;gap:8px;margin-bottom:28px}.head p,.soft{color:var(--soft)}.deep .head p{color:#d3eadd}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:10px 26px;border:0;border-radius:12px;background:var(--sun);color:#2a2005;font-weight:700;text-decoration:none}
+.btn:hover{background:#ffdd6b}.alt{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.alt:hover{background:#7f9b8c33}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+[hidden]{display:none!important}
+/* header */
+header{position:sticky;top:0;z-index:5;background:var(--crop);color:#fff;display:flex;align-items:center;gap:24px;padding:10px max(18px,calc((100% - 1200px)/2),4vw)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;font-size:17px;line-height:1.35}.brand svg{width:42px;height:42px;flex:none}.brand small{display:block;font:400 13px/1.4 "IBM Plex Sans Arabic",sans-serif;color:#cfe8da}
+.tabs{display:flex;gap:2px;margin-inline-start:auto}.tabs a{display:flex;align-items:center;gap:7px;text-decoration:none;padding:9px 13px;border-radius:9px;font-weight:500}.tabs svg{width:22px;height:22px;display:none}
+.tabs a:hover{background:#ffffff1f}.tabs a[aria-current]{background:#fff;color:var(--crop);font-weight:700}
+header .btn{min-height:44px;padding:6px 20px}
+/* hero */
+.hero{position:relative;height:clamp(640px,84vh,760px);overflow:hidden;background:linear-gradient(var(--sky1),var(--sky2) 62%);isolation:isolate}
+.scene{position:absolute;z-index:-1;bottom:0;left:50%;height:clamp(380px,60%,470px);width:auto;min-width:100%;aspect-ratio:2400/520;transform:translateX(-50%);max-width:none}
+.trim{height:34px;background:var(--crop) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='34'%3E%3Cg fill='none' stroke='%232ba6d4' stroke-width='2.5'%3E%3Cpath d='M0 4h64M0 30h64'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Ccircle cx='32' cy='13' r='4.6'/%3E%3Ccircle cx='27' cy='18' r='4.6'/%3E%3Ccircle cx='37' cy='18' r='4.6'/%3E%3C/g%3E%3Cpath d='M32 25c-4 0-7-2-8-5 4 0 6 1 8 3 2-2 4-3 8-3-1 3-4 5-8 5z' fill='%23f6cf4a'/%3E%3Cpath d='M0 11l6 6-6 6M64 11l-6 6 6 6' fill='%23f6cf4a'/%3E%3C/svg%3E") center/64px 34px repeat-x}
+.hero>div{padding:clamp(30px,5.2vh,56px) 20px 0;display:grid;justify-items:center;text-align:center;gap:14px;position:relative;z-index:1}.hero p{text-wrap:balance;font-size:clamp(16px,1.6vw,19px);line-height:1.7;max-width:52ch;font-weight:500}
+.hero .alt{background:light-dark(#ffffffd9,#0b1a14c0)}
+/* plan */
+.plan{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(20px,3vw,40px);align-items:center}.plan svg{width:100%;height:auto;display:block;border-radius:16px;background:linear-gradient(var(--sky1),var(--sky2))}
+.plan .g,.plan .in{transition:opacity .35s}.plan svg[data-s] .g{opacity:.16}.plan svg[data-s=yard] .yard,.plan svg[data-s=classes] .classes,.plan svg[data-s=fac] .fac{opacity:1}.in{opacity:0}.plan svg[data-s=furn] .in{opacity:1}.hero .in{display:none}
+.pick{display:grid;gap:8px}.pick button{text-align:start;background:none;border:0;border-radius:14px;padding:14px 18px;display:grid;gap:2px}.pick button:hover{background:light-dark(#d9e9df,#1b3b2d)}.pick button[aria-pressed=true]{background:var(--card);box-shadow:0 8px 24px #0d3a271a}
+.pick b{font:700 18px/1.5 Alexandria,sans-serif}.pick em,.path em{font-style:normal;font-weight:700;color:var(--nile);font-size:15px}.pick span{color:var(--soft)}
+/* people */
+.ppl{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,5vw,70px);align-items:center}.find{display:flex;gap:10px;align-items:end}.find label{flex:1}
+.stat{display:grid;gap:4px}.stat a{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;text-decoration:none;padding:14px 12px;border-bottom:1px solid var(--line);border-radius:8px}.stat a:hover{background:var(--mist)}.stat .num{font-size:32px}.stat .chan{width:clamp(70px,14vw,190px);height:12px}
+.num{font-size:34px;font-weight:800;line-height:1.25}.num small{font:500 15px "IBM Plex Sans Arabic",sans-serif;color:var(--soft)}
+.chan{height:16px;border-radius:8px;background:light-dark(#cddbd3,#2b473b);overflow:hidden}.chan i{display:block;height:100%;background:linear-gradient(#5cc8ec,#1b8fbf);transition:width .6s}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 16px}dt{color:var(--soft)}dd{margin:0;font-weight:500;text-align:left}
+/* money */
+.money{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}.money>div{display:grid;gap:10px;align-content:start}.deep .num small,.deep .soft{color:#d3eadd}.deep .chan{background:#0a4029}
+/* slides */
+.show{display:grid;grid-template-columns:1.5fr 1fr;background:var(--clay);color:#fff}.pics{position:relative;aspect-ratio:3/2;max-height:580px;width:100%;overflow:hidden}.pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}.pics .on{opacity:1}
+.say{padding:clamp(24px,4vw,56px);display:grid;align-content:center;gap:14px}.say p{color:#ecdfd5}.say h2{min-height:1.35em}.ctl{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.ctl button{background:none;border:1.5px solid #a98f80;border-radius:10px;min-width:46px;min-height:44px;padding:4px 12px;color:#fff}.ctl span{padding-inline:8px;color:#ecdfd5}
+/* path */
+.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);position:relative}.path::before{content:"";position:absolute;inset:14px 0 auto;height:12px;background:var(--line)}.path::after{content:"";position:absolute;top:14px;right:0;width:calc(25% + 34px);height:12px;background:var(--water)}
+.path li{padding:52px 0 0 22px;position:relative;display:grid;gap:4px;align-content:start}.path li::before{content:"";position:absolute;z-index:1;top:3px;right:0;width:34px;height:34px;border-radius:50%;background:var(--bg);border:5px solid var(--line)}.path .go::before{border-color:var(--water);background:#fff}.path em{font-style:normal;font-weight:700;color:var(--nile);font-size:15px}
+.how{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,5vw,70px);align-items:center}.how svg{width:100%;height:auto;border-radius:16px;display:block}
+/* list */
+.tools{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin-bottom:14px}label{display:grid;gap:5px;font-weight:500;font-size:15px}
+input,select,textarea{font:16px/1.5 "IBM Plex Sans Arabic",Tahoma,sans-serif;min-height:50px;width:100%;padding:9px 14px;border:1.5px solid light-dark(#7c9186,#5f7f70);border-radius:12px;background:var(--card);color:var(--ink)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}.seg legend{font-weight:500;font-size:15px;padding:0;margin-bottom:5px}.seg label{position:relative;display:block}.seg input{position:absolute;inset:0;opacity:0;min-height:0;height:100%;cursor:pointer}.seg span{display:flex;align-items:center;min-height:46px;padding:6px 16px;border-radius:12px;border:1.5px solid light-dark(#7c9186,#5f7f70);background:var(--card)}.seg input:checked+span{background:var(--crop);border-color:var(--crop);color:#fff;font-weight:700}.seg input:focus-visible+span{outline:3px solid var(--sun);outline-offset:2px}
+table{width:100%;border-collapse:collapse}th{font-size:14px;font-weight:500;color:var(--soft)}th,td{text-align:start;padding:13px 8px;border-bottom:1px solid var(--line)}td:first-child{color:var(--soft);width:44px}td.nm{font-weight:500}td .chan{height:8px;width:100%;max-width:190px;margin-top:5px}#tb td:last-child:not(:only-child){white-space:nowrap}td.ok{color:var(--nile);font-weight:700}
+.kind{display:grid;grid-template-columns:1fr 1fr;gap:18px}.kind div{border-inline-start:0;background:var(--card);padding:20px 22px;border-radius:14px}
+/* news */
+.news{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 26px}.news article:first-child{grid-column:1/-1;display:grid;grid-template-columns:1.5fr 1fr;gap:26px;align-items:center}.news img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;margin-bottom:12px}.news article:first-child h3{font-size:clamp(22px,2.6vw,30px)}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:16px 0;font-weight:700;font-size:17px;min-height:48px}details p{padding-bottom:18px;color:var(--soft)}
+/* join */
+.join{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}form{display:grid;gap:20px}.out{background:var(--mist);border-radius:16px;padding:22px;display:grid;gap:14px;position:sticky;top:90px}.out pre{margin:0;white-space:pre-wrap;font:inherit;background:var(--card);padding:16px;border-radius:12px}.err{color:light-dark(#a82a1c,#ff9f91);font-weight:500}
+footer{background:var(--clay);color:#f1e6dd;display:flex;flex-wrap:wrap;gap:18px 60px;justify-content:space-between;align-items:center;padding-block:36px!important}.vow{font:700 18px/1.7 Alexandria,sans-serif;color:#f6cf4a}footer .brand small{color:#d9c8bb}
+@media(max-width:1060px){header .btn{display:none}}
+@media(max-width:860px){
+body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}
+.tabs{position:fixed;z-index:9;inset:auto 0 0;background:var(--card);color:var(--ink);justify-content:space-around;gap:0;padding:5px 4px calc(5px + env(safe-area-inset-bottom,0px));box-shadow:0 -1px 0 var(--line),0 -8px 24px #0d3a271f}
+.tabs a{flex:1;flex-direction:column;gap:1px;font-size:13px;line-height:1.5;padding:5px 1px;color:var(--soft)}.tabs svg{display:block}.tabs a[aria-current]{background:none;color:light-dark(#0e5a3c,#7fd8a6)}
+header .btn{display:inline-flex;margin-inline-start:auto}
+.show,.how,.join,.plan,.ppl{grid-template-columns:1fr}.pics{aspect-ratio:4/3}.out{position:static}
+.path{grid-template-columns:1fr}.path::before{inset:10px 11px 30px auto;width:12px;height:auto}.path::after{top:10px;right:11px;width:12px;height:38%}.path li{padding:0 54px 28px 0}
+.news article:first-child{grid-template-columns:1fr;gap:0}}
+@media(max-width:700px){.money{grid-template-columns:1fr;gap:30px}.hero{height:690px}}
+@media(max-width:560px){.news,.kind{grid-template-columns:1fr}td,th{padding:12px 5px;font-size:15px}.brand small{display:none}td:first-child{width:30px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<header class="band"><a class="brand" href="#home">نفير منى الحلاوين</a>
-<nav aria-label="أقسام الموقع"><a href="#home">الرئيسية</a><a href="#members">المساهمون</a><a href="#accounts">الحسابات</a><a href="#updates">التنوير الأسبوعي</a><a href="#project">المشروع</a><a href="#join">سجّل مساهمتك</a></nav></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="logo" viewBox="0 0 48 48"><path d="M24 2 42 13v14c-7 0-13 1-18 5-5-4-11-5-18-5V13z" fill="#fff"/><path d="M20 30V20a4 4 0 0 1 8 0v10l-4 2z" fill="#0e5a3c"/><path d="M10 17h5v6h-5zM33 17h5v6h-5z" fill="#2ba6d4"/><path d="M24 46c-5-5-12-6-20-6V29c9 0 16 1 20 6 4-5 11-6 20-6v11c-8 0-15 1-20 6z" fill="#f6cf4a"/><path d="M24 35v11" stroke="#0e5a3c" stroke-width="2.2"/></symbol>
+</defs></svg>
+<header><a class="brand" href="#home"><svg aria-hidden="true"><use href="#logo"/></svg><span>نفير منى الحلاوين<small>المدرسة الثانوية، ولاية الجزيرة</small></span></a>
+<nav class="tabs" aria-label="أقسام الموقع" id="tabs"></nav><a class="btn" href="#join">ساهم</a></header>
 <main>
 <div data-view="home">
- <section class="hero"><div><h1>نبني مدرسة منى الحلاوين الثانوية</h1><p>نفير يجمع أبناء القرية في الداخل والمهجر لإكمال مدرسة ثانوية تخدم أبناءنا، وكل مساهمة فيه مسجّلة ومعلنة.</p><div class="row"><a class="btn" href="#join">سجّل مساهمتك</a><a class="btn ghost" href="#accounts">اطّلع على الحسابات</a></div></div><div class="slides" id="slides" role="group" aria-label="صور العمل في المدرسة"></div></section>
- <section class="band"><div class="head"><h2>جدار النفير</h2><p>كل مساهم طوبة في الجدار، وتحمرّ الطوبة بقدر ما سُدّد من التعهد.</p></div><div class="wall" id="wall"></div><div class="key"><span><i style="background:var(--brick)"></i><b id="kp"></b></span><span><i style="background:linear-gradient(var(--brick),var(--brick)) right bottom/50% 6px no-repeat"></i><b id="kh"></b></span><span><i></i><b id="ku"></b></span></div></section>
- <section class="band pale"><div class="head"><h2>ما سُدّد من التعهدات</h2><p>كل عملة على حدة، دون تحويل بينها.</p></div><div class="bars" data-bars></div></section>
- <section class="band"><div class="head"><h2>من موقع المدرسة</h2><a href="#updates">كل التنويرات</a></div><div class="news" data-news="1,3"></div></section>
+<section class="hero"><svg class="scene" id="scene" viewBox="-400 0 2400 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+<div><h1>مدرسة منى الحلاوين الثانوية، لأبنائنا وبناتنا</h1><p>صرح تعليمي طالما انتظرناه، يبنيه أهل القرية بسواعدهم وأموالهم، في الجزيرة وفي المهجر.</p><div class="row" style="justify-content:center"><a class="btn" href="#join">ساهم في البناء</a><a class="btn alt" href="#members">ابحث عن اسمك</a></div></div></section>
+<div class="trim" aria-hidden="true"></div>
+<section class="show" aria-label="صور العمل"><div class="pics" id="pics"></div><div class="say"><h2 id="cap"></h2><p id="cat"></p><div class="ctl"><button type="button" id="prev" aria-label="الصورة السابقة">السابق</button><button type="button" id="next" aria-label="الصورة التالية">التالي</button><button type="button" id="pp"></button><span id="cn"></span></div><a href="#updates">كل التنويرات</a></div></section>
+<section class="band mist"><div class="head"><h2>المدرسة التي نبنيها</h2><p>رسم تصوّري. اختر مرحلة لترى مكانها في المدرسة.</p></div><div class="plan"><svg id="plan" viewBox="90 90 1420 430" role="img" aria-label="رسم تصوّري للمدرسة"></svg><div class="pick" id="pick"></div></div></section>
+<section class="band"><div class="ppl"><div class="head" style="margin:0"><h2 id="fh"></h2><p>لكل من وضع لبنة في هذا المشروع اسم في الكشف، مع تعهده وما سدّده منه.</p><form class="find" id="hf"><label>ابحث باسمك<input id="hq" type="search" autocomplete="off" placeholder="مثال: عبدالقادر"></label><button class="btn">بحث</button></form></div><div class="stat" id="stat"></div></div></section>
+<section class="band deep"><div class="head"><h2>ما وصل الصندوق</h2><p>كل عملة وحدها، دون تحويل أو جمع بينها.</p></div><div class="money" data-money></div></section>
 </div>
 <div data-view="members" hidden>
- <section class="band"><div class="head"><h1>المساهمون</h1><p id="count" aria-live="polite"></p></div>
- <div class="tools"><label style="flex:2 1 220px">ابحث بالاسم<input id="q" type="search" autocomplete="off"></label><label style="flex:1 1 130px">الحالة<select id="fs"><option value="">الكل</option><option value="2">سدّد كاملاً</option><option value="1">سدّد جزءاً</option><option value="0">لم يسدّد بعد</option></select></label><label style="flex:1 1 130px">العملة<select id="fc"><option value="">الكل</option><option>ريال</option><option>درهم</option><option>جنيه</option></select></label></div>
- <table><thead><tr><th>م</th><th>الاسم</th><th>المساهمة</th><th>الحالة</th></tr></thead><tbody id="tb"></tbody></table></section>
- <section class="band pale"><div class="head"><h2>المساهمات العينية</h2><p>مواد وأعمال من كشف أبناء القرية بالمهجر.</p></div><div class="two"><div><h3>أسامة عبدالواحد البشير</h3><p>طوب أحمر، عدد 2,000 طوبة</p></div><div><h3>محمد عبدالواحد البشير</h3><p>إكمال عرش الفصل الثانوي</p></div></div></section>
-</div>
+<section class="band"><div class="head"><h1>كشف المساهمين</h1><p id="count" aria-live="polite"></p></div>
+<div class="tools"><label style="flex:1 1 260px">ابحث باسمك<input id="q" type="search" autocomplete="off" placeholder="مثال: عبدالقادر"></label><label style="flex:0 1 160px">العملة<select id="fc"><option value="">كل العملات</option><option>ريال</option><option>درهم</option><option>جنيه</option></select></label></div><fieldset class="seg" id="fs" style="margin-bottom:18px"><legend>حالة السداد</legend></fieldset>
+<table><thead><tr><th>م</th><th>الاسم</th><th>التعهد</th><th>السداد</th></tr></thead><tbody id="tb"></tbody></table></section>
+<section class="band mist"><div class="head"><h2>مساهمات بالمواد والعمل</h2><p>التحية لكل من شارك بجهده ومواده.</p></div><div class="kind"><div><h3>أسامة عبدالواحد البشير</h3><p class="soft">طوب أحمر، 2,000 طوبة</p></div><div><h3>محمد عبدالواحد البشير</h3><p class="soft">إكمال عرش الفصل الثانوي</p></div></div></section></div>
 <div data-view="accounts" hidden>
- <section class="band"><div class="head"><h1>الحسابات</h1><p>ما دخل الصندوق وما خرج منه، معلن للجميع.</p></div><h2 style="margin-bottom:20px">الوارد</h2><div class="bars" data-bars></div></section>
- <section class="band pale"><div class="head"><h2>المنصرف</h2><p>كل مبلغ خرج من الصندوق، مع إيصاله.</p></div>
- <table><thead><tr><th>البند</th><th>المبلغ</th><th>التاريخ</th><th>الإيصال</th></tr></thead><tbody id="exp"></tbody></table></section>
-</div>
-<div data-view="updates" hidden>
- <section class="band"><div class="head"><h1>التنوير الأسبوعي</h1><p>صور العمل من الموقع. </p></div><div class="news" data-news="all"></div></section>
-</div>
+<section class="band deep"><div class="head"><h1>دفتر الصندوق</h1><p>ما تعهّد به الناس، وما وصل منه فعلاً، وأين صُرف.</p></div><div class="money" data-money></div></section>
+<section class="band"><div class="head"><h2>المنصرف</h2><p>كل مبلغ يخرج من الصندوق يُسجَّل هنا مع إيصاله.</p></div><table><thead><tr><th>البند</th><th>المبلغ</th><th>التاريخ</th><th>الإيصال</th></tr></thead><tbody id="exp"></tbody></table></section></div>
+<div data-view="updates" hidden><section class="band"><div class="head"><h1>التنوير الأسبوعي</h1><p>تركوا منازلهم وشمّروا عن سواعدهم. هذه أخبار عملهم وصوره من أرض المدرسة.</p></div><div class="news" id="news"></div></section></div>
 <div data-view="project" hidden>
- <section class="hero"><div><h1>عن المشروع</h1><p>مدرسة ثانوية في قرية منى الحلاوين بالسودان، يبنيها أهلها بالنفير: مال من المهجر، وعمل باليد في القرية.</p></div><img src="gate.jpg" alt="بوابة المدرسة بعد تركيبها بين عمودين من الطوب الأحمر" style="max-height:440px"></section>
- <section class="band"><div class="head"><h2>خطوات التنفيذ</h2><p>تقسيم مقترح تعدّله اللجنة. الأحمر ما يظهر العمل فيه في الصور.</p></div><ol class="steps"><li class="on"><h3>الساحة والبوابة</h3><p>نظافة الموقع والتشجير وبناء أعمدة البوابة.</p></li><li class="on"><h3>الفصول</h3><p>البناء والعرش واللياسة والدهان.</p></li><li><h3>المرافق</h3><p>السور والمكاتب ودورات المياه.</p></li><li><h3>التأثيث والافتتاح</h3><p>المقاعد والسبورات وبدء الدراسة.</p></li></ol></section>
- <section class="band pale two"><div><h2>لماذا هذا الموقع</h2></div><ul><li>يوضّح أهداف المشروع وخطوات تنفيذه.</li><li>ينشر تنويراً أسبوعياً عن سير العمل.</li><li>يعرض ما جُمع وأوجه صرفه.</li><li>يوثّق المساهمات ومن سدّد ومن لم يسدّد.</li><li>يصل أبناء القرية في الداخل والخارج.</li></ul></section>
-</div>
-<div data-view="join" hidden>
- <section class="band two"><div style="display:grid;gap:22px;align-content:start"><h1>سجّل مساهمتك</h1><p>املأ البيانات لتحصل على رسالة جاهزة تنسخها وترسلها إلى مجموعة النفير.</p>
- <form id="f"><label class="w">الاسم<input id="nm" required autocomplete="name"></label><label>بلد الإقامة<input id="co" autocomplete="country-name"></label><label>نوع المساهمة<select id="ty"><option>ريال سعودي</option><option>درهم إماراتي</option><option>جنيه سوداني</option><option>مساهمة عينية</option></select></label><label class="w"><span id="amtl">المبلغ</span><input id="amt" required inputmode="numeric"></label><label class="w">طريقة السداد<select id="how"><option>دفعة واحدة</option><option>أقساط</option></select></label><button class="btn w">جهّز الرسالة</button></form>
- <div id="out" hidden><label>رسالتك<textarea id="msg-o" rows="5" readonly></textarea></label><button class="btn ghost" id="cp" type="button">نسخ الرسالة</button></div></div>
- <div><h2 style="margin-bottom:12px">طرق السداد والتواصل</h2><p style="color:var(--soft)">تُنشر هذه البيانات هنا فور اعتمادها من اللجنة.</p><div class="blank"><b>مسؤول السداد في السعودية</b><span>قريباً</span></div><div class="blank"><b>مسؤول السداد في الإمارات</b><span>قريباً</span></div><div class="blank"><b>الحساب داخل السودان</b><span>قريباً</span></div><div class="blank"><b>رابط مجموعة النفير</b><span>قريباً</span></div><img src="plant.jpg" alt="أحد أهل القرية يغرس شتلة في ساحة المدرسة" style="margin-top:28px;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%"></div></section>
-</div>
+<section class="band mist"><div class="how"><div class="head" style="margin:0"><h1>صرح تعليمي طالما انتظرناه</h1><p>لبّى أهل منى الحلاوين نداء الواجب، فأقاموا سور المدرسة بالشوك وصانوا الفصول، ليجد أبناؤنا وبناتنا مكاناً مهيأً للتعليم في قريتهم. المدرسة وفاء للقرية، واستثمار في مستقبل أجيالها.</p><div class="row"><a class="btn" href="#join">ساهم في البناء</a></div></div><img src="gate.jpg" alt="بوابة المدرسة بين عمودين من الطوب الأحمر" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px"></div></section>
+<section class="band"><div class="head"><h2>مسار البناء</h2><p>مراحل مقترحة، والأزرق ما بدأ العمل فيه.</p></div><ol class="path"><li class="go"><h3>الساحة والبوابة</h3><em>العمل جارٍ</em><p>نظافة الأرض والتشجير وسور الشوك وبناء البوابة.</p></li><li class="go"><h3>الفصول</h3><em>العمل جارٍ</em><p>صيانة الفصول والعرش واللياسة والدهان.</p></li><li><h3>المرافق</h3><p>المكاتب ودورات المياه وخزان الماء.</p></li><li><h3>التأثيث والافتتاح</h3><p>المقاعد والسبورات وبدء الدراسة.</p></li></ol></section>
+<section class="band mist"><div class="head"><h2>أسئلة أهلنا</h2></div>
+<details open><summary>هل أستطيع السداد بالأقساط؟</summary><p>نعم. تُسجَّل كل دفعة باسمك، ويظهر في الكشف ما سدّدته وما تبقّى.</p></details><details><summary>من يرى اسمي ومساهمتي؟</summary><p>الكشف مفتوح لكل من يزور الموقع، ويشمل الاسم والتعهد وما سُدّد منه. لا تُنشر أرقام الهواتف.</p></details><details><summary>هل أساهم بالمواد أو العمل بدل المال؟</summary><p>نعم. اختر «مواد أو عمل» عند تسجيل المساهمة واكتب ما تقدّمه.</p></details><details><summary>وجدت خطأ في بياناتي، ماذا أفعل؟</summary><p>أرسل التصحيح إلى لجنة النفير في مجموعة القرية لتعدّله في الكشف.</p></details></section></div>
+<div data-view="join" hidden><section class="band"><div class="join"><div><div class="head"><h1>ضع لبنتك في المدرسة</h1><p>القرية تستحق منا الكثير. املأ البيانات، ثم أرسل الرسالة الجاهزة إلى مجموعة النفير.</p></div>
+<form id="f" novalidate><label>الاسم كما تريده في الكشف<input id="nm" autocomplete="name"></label><label>بلد الإقامة (اختياري)<input id="co" autocomplete="country-name"></label>
+<fieldset class="seg" id="ty"><legend>نوع المساهمة</legend></fieldset><fieldset class="seg" id="qk"><legend>المبلغ</legend></fieldset><label><span id="al">أو اكتب مبلغاً آخر</span><input id="amt" inputmode="numeric" autocomplete="off"></label>
+<fieldset class="seg" id="hw"><legend>طريقة السداد</legend></fieldset><p class="err" id="er" role="alert" hidden></p></form></div>
+<aside class="out"><h3>رسالتك الجاهزة</h3><pre id="msg"></pre><div class="row"><a class="btn" id="wa" target="_blank" rel="noopener">أرسلها عبر واتساب</a><button class="btn alt" id="cp" type="button">نسخ</button></div><p class="soft">يظهر اسمك في الكشف بعد أن تضيفه اللجنة.</p><h3>أين أحوّل المبلغ؟</h3><p class="soft">تُنشر أسماء مسؤولي السداد وطريقة التحويل هنا قريباً.</p></aside></div></section></div>
 </main>
-<footer class="band"><b class="brand">نفير منى الحلاوين</b><p>المدرسة الثانوية بقرية منى الحلاوين، السودان<br><span id="upd"></span></p></footer>
+<div class="trim" aria-hidden="true"></div><footer class="band"><a class="brand" href="#home"><svg aria-hidden="true"><use href="#logo"/></svg><span>نفير منى الحلاوين<small>ولاية الجزيرة، السودان</small></span></a><p class="vow">بسواعد أبناء القرية يتحقق المستحيل</p><p id="upd"></p></footer>
 <script>
 (async()=>{
-let data;try{const q=await fetch("data.json",{cache:"no-cache"});if(!q.ok)throw 0;data=await q.json()}catch{document.querySelector("main").insertAdjacentHTML("afterbegin",'<p class="band" role="alert">تعذّر تحميل بيانات النفير. حدّث الصفحة بعد قليل.</p>');data={members:[],expenses:[],updates:[]}}
-const esc=v=>String(v??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
-const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)],nf=n=>n.toLocaleString('en-US');
-const R='ريال',D='درهم',G='جنيه';
-const P=data.members.map((x,i)=>({i,n:esc(x.name),a:+x.amount,c:esc(x.currency),pays:(x.payments||[]).map(Number)}));
-const got=x=>x.pays.reduce((s,v)=>s+v,0),st=x=>got(x)>=x.a?2:got(x)>0?1:0;;
-const N=data.updates.map(x=>[esc(x.image),esc(x.title),esc(x.text),esc(x.date)]);
-if(N.length){const e=$('slides'),pos=['50% 62%','50% 50%','50% 40%','50% 50%','50% 45%'];let k=0,play=!matchMedia('(prefers-reduced-motion:reduce)').matches,tm;
-e.innerHTML=N.map(([f,t,d],i)=>`<img src="${f}" alt="${d}" style="object-position:${pos[i]||'50% 50%'}">`).join('')+`<div class="ctl"><span id="cap"></span>${N.map(([f,t],i)=>`<button type="button" data-k="${i}" aria-label="${t}"></button>`).join('')}<button type="button" id="pp"></button></div>`;
-const im=[...e.querySelectorAll('img')],bt=[...e.querySelectorAll('[data-k]')];
-const go=n=>{k=n;im.forEach((x,i)=>{x.classList.toggle('on',i===k);x.setAttribute('aria-hidden',i!==k)});bt.forEach((b,i)=>i===k?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));$('cap').textContent=N[k][1];
- clearTimeout(tm);if(play)tm=setTimeout(()=>go((k+1)%N.length),5000);$('pp').textContent=play?'إيقاف':'تشغيل'};
-e.addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;if(b.id==='pp'){play=!play;go(k)}else go(+b.dataset.k)});go(0)}
-const norm=s=>s.replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,'');
-all('[data-news]').forEach(e=>e.innerHTML=(e.dataset.news==='all'?N:e.dataset.news.split(',').map(i=>N[i])).filter(Boolean).map(([f,t,d,w])=>`<article><img src="${f}" alt="${t}"><h3>${t}</h3><p>${w?w+". ":""}${d}</p></article>`).join(''));
-$('exp').innerHTML=data.expenses.map(x=>`<tr><td style="color:inherit">${esc(x.item)}</td><td>${nf(+x.amount)} ${esc(x.currency)}</td><td>${esc(x.date)}</td><td>${x.receipt?`<a href="${esc(x.receipt)}">عرض الإيصال</a>`:'<span class="no">لا يوجد</span>'}</td></tr>`).join('')||'<tr><td colspan="4">لم يُسجَّل أي صرف حتى الآن.</td></tr>';$('upd').textContent=data.updated?`آخر تحديث: ${data.updated}`:'';
-const table=()=>{const q=norm($('q').value),s=$('fs').value,c=$('fc').value;
- const L=P.filter(x=>norm(x.n).includes(q)&&(!s||st(x)===+s)&&(!c||x.c===c));
- $('count').textContent=`المعروض ${L.length} من ${P.length} مساهماً`;
- $('tb').innerHTML=L.map(x=>`<tr><td>${x.i+1}</td><td>${x.n}</td><td>${nf(x.a)} ${x.c}</td><td>${['<span class="no">لم يسدّد بعد</span>',`<span class="st">سدّد ${nf(got(x))}</span><br><span class="no">المتبقي ${nf(x.a-got(x))}</span>`,'<span class="st">سدّد كاملاً</span>'][st(x)]}</td></tr>`).join('')||'<tr><td colspan="4">لا يوجد مساهم بهذا الاسم أو التصنيف.</td></tr>'};
-const draw=()=>{const k=[0,1,2].map(v=>P.filter(x=>st(x)===v).length);
- $('wall').innerHTML=P.map(x=>`<div class="${['','part','paid'][st(x)]}" style="--w:${got(x)/x.a*100}%"><b>${x.n}</b><span>${st(x)===1?nf(got(x))+' من ':''}${nf(x.a)} ${x.c}</span></div>`).join('')+'<a class="free call" href="#join">ضع طوبتك هنا</a>'+Array.from({length:10},(_,i)=>`<div class="free">${41+i}</div>`).join('');
- $('kp').textContent=`سدّد كاملاً: ${k[2]}`;$('kh').textContent=`سدّد جزءاً: ${k[1]}`;$('ku').textContent=`لم يسدّد بعد: ${k[0]}`;
- const h=[[R,'ريال سعودي'],[D,'درهم إماراتي'],[G,'جنيه سوداني']].map(([c,t])=>{const L=P.filter(x=>x.c===c),T=L.reduce((s,x)=>s+x.a,0),v=L.reduce((s,x)=>s+got(x),0);return`<div class="bar"><strong>${nf(v)}<small>${t}</small></strong><div class="track"><i style="width:${T?v/T*100:0}%"></i></div><span>من أصل ${nf(T)} تعهّد بها ${L.length===1?'مساهم واحد':L.length+(L.length>10?' مساهماً':' مساهمين')}</span></div>`}).join('');
- all('[data-bars]').forEach(e=>e.innerHTML=h);table()};
-['q','fs','fc'].forEach(i=>$(i).addEventListener('input',table));
-const kind=()=>{const k=$('ty').value==='مساهمة عينية';$('amtl').textContent=k?'وصف المساهمة':'المبلغ';$('amt').inputMode=k?'text':'numeric';$('how').parentNode.hidden=k};$('ty').addEventListener('change',kind);
-$('f').addEventListener('submit',e=>{e.preventDefault();const k=$('ty').value,co=$('co').value.trim();$('msg-o').value=`السلام عليكم\nأرغب في المساهمة في نفير المدرسة الثانوية.\nالاسم: ${$('nm').value.trim()}${co?`\nبلد الإقامة: ${co}`:''}\nالمساهمة: ${$('amt').value.trim()}${k==='مساهمة عينية'?' (عينية)':` ${k}\nطريقة السداد: ${$('how').value}`}`;$('out').hidden=false;$('msg-o').focus()});
-$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg-o').value);$('cp').textContent='نُسخت الرسالة'}catch{$('msg-o').select();$('cp').textContent='حدّد النص وانسخه يدوياً'}});
-const route=()=>{const V=all('[data-view]'),h=location.hash.slice(1),v=V.some(x=>x.dataset.view===h)?h:'home';V.forEach(x=>x.hidden=x.dataset.view!==v);all('nav a').forEach(a=>{const on=a.hash==='#'+v;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on){const n=a.parentNode;n.scrollLeft+=a.getBoundingClientRect().left-n.getBoundingClientRect().left-40}});scrollTo(0,0)};
-addEventListener('hashchange',route);draw();route();
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)],nf=n=>n.toLocaleString('en-US'),esc=v=>String(v??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+/* nav */
+const ic={home:'M3 11 12 4l9 7v9h-6v-6H9v6H3z',members:'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',accounts:'M5 3h12a2 2 0 0 1 2 2v16H7a2 2 0 0 1-2-2zM9 8h6M9 12h6',updates:'M4 6h16v13H4zM4 15l5-4 4 3 3-2 4 3',project:'M3 20h18M5 20V9l7-4 7 4v11M10 20v-6h4v6'};
+$('tabs').innerHTML=[['home','الرئيسية'],['members','المساهمون'],['accounts','الحسابات'],['updates','التنوير'],['project','المشروع']].map(([k,t])=>`<a href="#${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${ic[k]}"/></svg>${t}</a>`).join('');
+/* the school drawing, used in the hero and in the stage picker */
+{const rect=(x,y,w,h,f,o='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${o}/>`,times=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const shut=(x,y)=>rect(x,y,34,44,'#d79a2b')+times(5,i=>rect(x+3,y+5+i*8,28,2.4,'#8f6213')),door=(x,y,w,h)=>rect(x,y,w,h,'#1b7fa6')+rect(x+w/2-1,y,2,h,'#0e5876')+rect(x+w/2+4,y+h/2,3,8,'#f6cf4a');
+const neem=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M-6 0c2-30 0-50-4-74h18C5-50 6-28 9 0z" fill="#6b4a2f"/><path d="M-62-84c-14-26 8-46 28-42 6-26 52-32 64-6 26-6 44 20 30 42 6 24-22 32-38 24-20 16-44 12-54-2-18 4-32-2-30-16z" fill="#2c8a57"/><path d="M-34-126c6-26 52-32 64-6 14-3 26 3 32 13-34-10-66-6-90 14-12-2-22 0-30 6-10-20 8-32 24-27z" fill="#4bab74"/></g>`;
+const wing=x=>rect(x,262,330,138,'#fff')+rect(x,366,330,34,'#cfe6ee')+times(3,i=>shut(x+12+i*110,300)+door(x+58+i*110,296,40,104))+rect(x-10,250,350,14,'#0e5a3c')+times(4,i=>rect(x-4+i*110,264,8,136,'#dfe7e4'))+rect(x-10,264,350,6,'#00000018');
+const brick=(x,w)=>rect(x,426,w,46,'#a5402b')+rect(x,420,w,8,'#7d2e1e')+times(3,k=>rect(x,437+k*11,w,1.6,'#d08a76'))+times(Math.floor(w/26),i=>times(4,k=>(i*26+(k%2)*13)<w?rect(x+i*26+(k%2)*13,428+k*11,1.6,10,'#d08a76'):''));
+const post=x=>rect(x,352,44,122,'#b2482f')+rect(x-5,344,54,10,'#7d2e1e')+times(10,k=>rect(x,364+k*11,44,1.6,'#dd9a86')+rect(x+(k%2?14:28),365+k*11,1.6,10,'#dd9a86'));
+const leaf=(x,d)=>`<g stroke="#1f3b3a" fill="none" stroke-width="2.6"><path stroke-width="5" d="M${x} 366L${x+d*40} 376V486L${x} 468z"/>${times(5,k=>`<path d="M${x} ${372+k*20}L${x+d*40} ${396+k*20}M${x} ${392+k*20}L${x+d*40} ${378+k*20}"/>`)}</g>`;
+const far=`<g style="fill:var(--far)">${times(60,i=>{const x=-420+i*42,h=16+(i*29%17);return`<ellipse cx="${x}" cy="${390-h*.5}" rx="34" ry="${h}"/>`})}</g>${rect(-400,384,2400,18,'#2c8a57')}${rect(-400,390,2400,3,'#58bfe0')}${times(120,i=>`<circle cx="${-396+i*20}" cy="${397+(i%2)*2}" r="2.4" fill="#fff"/>`)}`;
+const yard=`<g class="g yard"><rect x="-400" y="400" width="2400" height="120" style="fill:var(--sand)"/><path d="M752 400h96l58 120H694z" style="fill:var(--walk)"/>${neem(576,398,1.05)}${neem(1024,398,1.05)}${neem(180,404,1.25)}${neem(1420,404,1.25)}${neem(-160,404,1.4)}${neem(1760,404,1.4)}</g>`;
+const front=`<g class="g yard">${brick(-400,1066)}${brick(934,1066)}${leaf(710,1)}${leaf(890,-1)}${post(666)}${post(890)}</g>`;
+const mid=`<g class="g fac">${rect(620,206,360,194,'#fff')}${rect(620,366,360,34,'#cfe6ee')}${rect(606,192,388,16,'#0e5a3c')}${rect(650,222,300,42,'#0e5a3c','rx="6"')}<text x="800" y="251" text-anchor="middle" fill="#fff" font-family="Alexandria,Tahoma" font-weight="700" font-size="21">مدرسة منى الحلاوين الثانوية</text>${shut(650,298)}${shut(696,298)}${shut(870,298)}${shut(916,298)}<path d="M756 400v-76a44 44 0 0 1 88 0v76z" fill="#0e5876"/>${door(764,326,72,74)}<path d="M764 326a36 36 0 0 1 72 0z" fill="#f6cf4a"/>${rect(1330,322,76,78,'#f4f7f5')}${rect(1324,314,88,10,'#0e5a3c')}${door(1354,346,28,54)}<path d="M1450 400l8-120M1510 400l-8-120M1454 340h52" stroke="#4f625a" stroke-width="5" fill="none"/>${rect(1444,226,72,56,'#2ba6d4','rx="8"')}${rect(1444,238,72,4,'#1b7fa6')}</g>`;
+const flag=`<g class="g fac"><path d="M960 192V108" stroke="#6d7f77" stroke-width="5"/><path d="M962 110h66v13h-66z" fill="#d21034"/><path d="M962 123h66v13h-66z" fill="#fff"/><path d="M962 136h66v13h-66z" fill="#111"/><path d="M962 110l22 19.500-22 19.500z" fill="#007229"/></g>`;
+const desk=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})">${rect(-58,-46,116,12,'#c98a1f')}${rect(-58,-34,116,14,'#9a6a18')}${rect(-50,-20,7,36,'#4f625a')}${rect(43,-20,7,36,'#4f625a')}${rect(-46,4,92,9,'#c98a1f')}<path d="M-20-46c8-6 14-6 20-1 6-5 12-5 20 1v-8c-8-6-14-6-20-1-6-5-12-5-20 1z" fill="#fff"/></g>`;
+const inside=`<g class="in">${rect(90,90,1420,430,'#f5efe0')}${rect(90,300,1420,90,'#cfe6ee')}${rect(90,388,1420,132,'#cdb08a')}${rect(500,128,600,190,'#7a5326','rx="6"')}${rect(514,142,572,162,'#164a36')}<text x="800" y="212" text-anchor="middle" fill="#fff" font-family="Alexandria,Tahoma" font-weight="700" font-size="34">الدرس الأول</text><path d="M660 244h280M700 268h200" stroke="#fff" stroke-width="4" stroke-dasharray="60 12 34 10" opacity=".55"/>${shut(250,160).replace(/^/,'<g transform="translate(-250 -160) scale(2)">')+'</g>'}${`<g transform="translate(-1290 -160) scale(2)">${shut(1290,160)}</g>`}${[330,565,800,1035,1270].map(x=>desk(x,412,.9)).join('')}${[270,535,800,1065,1330].map(x=>desk(x,492,1.25)).join('')}</g>`;
+const art=far+yard+`<g class="g classes">${wing(262)}${wing(1008)}</g>`+flag+mid+front;$('scene').innerHTML=`<circle cx="1230" cy="150" r="52" style="fill:var(--orb)"/>`+art;$('plan').innerHTML=art+inside;
+const S=[['yard','الساحة والبوابة','نظافة الأرض والتشجير وسور الشوك وبناء البوابة.',1],['classes','الفصول','صيانة الفصول والعرش واللياسة والدهان.',1],['fac','المرافق','المكاتب ودورات المياه وخزان الماء.'],['furn','التأثيث والافتتاح','المقاعد والسبورات وبدء الدراسة.']];
+$('pick').innerHTML=S.map(([k,t,x,g])=>`<button type="button" data-k="${k}" aria-pressed="false"><b>${t}</b>${g?'<em>العمل جارٍ</em>':''}<span>${x}</span></button>`).join('');
+$('pick').onclick=e=>{const b=e.target.closest('button');if(!b)return;const on=b.getAttribute('aria-pressed')!=='true';all('#pick button').forEach(q=>q.setAttribute('aria-pressed',on&&q===b));on?$('plan').dataset.s=b.dataset.k:delete $('plan').dataset.s}}
+/* data */
+let data;try{const r=await fetch('data.json',{cache:'no-cache'});if(!r.ok)throw 0;data=await r.json()}catch{document.querySelector('main').insertAdjacentHTML('afterbegin','<p class="band" role="alert">تعذّر تحميل بيانات النفير. حدّث الصفحة بعد قليل.</p>');data={members:[],expenses:[],updates:[]}}
+const P=data.members.map((x,i)=>({i,n:esc(x.name),a:+x.amount,c:esc(x.currency),pays:(x.payments||[]).map(Number)})),got=x=>x.pays.reduce((s,v)=>s+v,0),st=x=>got(x)>=x.a?2:got(x)>0?1:0,pc=x=>Math.min(100,got(x)/x.a*100),norm=s=>s.replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,'');
+const cnt=[0,1,2].map(v=>P.filter(x=>st(x)===v).length);
+$('fh').textContent=`${P.length} مساهماً حتى الآن`;$('upd').textContent=data.updated?`آخر تحديث للكشف: ${data.updated}`:'';
+$('stat').innerHTML=[[2,'سدّدوا كاملاً'],[1,'سدّدوا جزءاً'],[0,'لم يسدّدوا بعد']].map(([v,t])=>`<a href="#members" data-v="${v}"><span class="num">${cnt[v]}</span><b>${t}</b><span class="chan"><i style="width:${P.length?cnt[v]/P.length*100:0}%"></i></span></a>`).join('');
+/* money */
+const mh=[['ريال','ريال سعودي'],['درهم','درهم إماراتي'],['جنيه','جنيه سوداني']].map(([c,t])=>{const L=P.filter(x=>x.c===c),T=L.reduce((s,x)=>s+x.a,0),v=L.reduce((s,x)=>s+got(x),0),n=L.length;return`<div><div class="num">${nf(v)} <small>${t}</small></div><div class="chan"><i style="width:${T?v/T*100:0}%"></i></div><p class="soft">من ${nf(T)} تعهّد بها ${n===1?'مساهم واحد':n+(n>10?' مساهماً':' مساهمين')}</p></div>`}).join('');all('[data-money]').forEach(e=>e.innerHTML=mh);
+$('exp').innerHTML=data.expenses.map(x=>`<tr><td class="nm" style="color:inherit;width:auto">${esc(x.item)}</td><td>${nf(+x.amount)} ${esc(x.currency)}</td><td>${esc(x.date)}</td><td>${x.receipt?`<a href="${esc(x.receipt)}">عرض</a>`:'لا يوجد'}</td></tr>`).join('')||'<tr><td colspan="4" style="width:auto">لم يُسجَّل أي صرف حتى الآن.</td></tr>';
+/* list */
+const seg=(id,name,o,on=0)=>$(id).insertAdjacentHTML('beforeend',o.map(([v,t],i)=>`<label><input type="radio" name="${name}" id="${name}${i}" value="${v}" ${i===on?'checked':''}><span>${t}</span></label>`).join('')),val=n=>document.querySelector(`[name=${n}]:checked`)?.value??'';
+seg('fs','s',[['','الكل '+P.length],['2','سدّد كاملاً '+cnt[2]],['1','سدّد جزءاً '+cnt[1]],['0','لم يسدّد بعد '+cnt[0]]]);
+const list=()=>{const q=norm($('q').value),s=val('s'),c=$('fc').value,L=P.filter(x=>norm(x.n).includes(q)&&(s===''||st(x)===+s)&&(!c||x.c===c));$('count').textContent=`${L.length} من ${P.length} مساهماً`;
+$('tb').innerHTML=L.map(x=>`<tr><td>${x.i+1}</td><td class="nm">${x.n}</td><td>${nf(x.a)} ${x.c}</td><td class="${st(x)===2?'ok':''}">${['لم يسدّد بعد',`سدّد ${nf(got(x))}<br>المتبقي ${nf(x.a-got(x))}`,'سدّد كاملاً'][st(x)]}<div class="chan"><i style="width:${pc(x)}%"></i></div></td></tr>`).join('')||'<tr><td colspan="4" style="width:auto">لا يوجد اسم مطابق. جرّب جزءاً من الاسم، أو <a href="#join">سجّل مساهمتك</a>.</td></tr>'};
+['q','fc','fs'].forEach(i=>$(i).addEventListener('input',list));list();
+const open=(q,v)=>{$('q').value=q;$('fc').value='';all('[name=s]').forEach(e=>e.checked=e.value===v);list();location.hash='members'};
+$('hf').onsubmit=e=>{e.preventDefault();open($('hq').value,'')};$('stat').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();open('',a.dataset.v)}};
+/* news and slides */
+const N=data.updates.map(x=>({m:esc(x.image),t:esc(x.title),x:esc(x.text),d:esc(x.date)}));
+$('news').innerHTML=N.map(n=>`<article><img src="${n.m}" alt="${n.t}" loading="lazy"><div>${n.d?`<p class="soft">${n.d}</p>`:''}<h3>${n.t}</h3><p class="soft">${n.x}</p></div></article>`).join('')||'<p>لا توجد أخبار بعد.</p>';
+if(N.length){$('pics').innerHTML=N.map(n=>`<img src="${n.m}" alt="${n.x}">`).join('');const im=all('#pics img');let k=0,play=!matchMedia('(prefers-reduced-motion:reduce)').matches,tm;const go=n=>{k=(n+N.length)%N.length;im.forEach((e,i)=>{e.classList.toggle('on',i===k);e.setAttribute('aria-hidden',i!==k)});$('cap').textContent=data.updates[k].title;$('cat').textContent=data.updates[k].text;$('cn').textContent=`${k+1} من ${N.length}`;$('pp').textContent=play?'إيقاف':'تشغيل';clearTimeout(tm);if(play)tm=setTimeout(()=>go(k+1),5000)};
+$('prev').onclick=()=>go(k-1);$('next').onclick=()=>go(k+1);$('pp').onclick=()=>{play=!play;go(k)};go(0)}else document.querySelector('.show').hidden=true;
+/* join */
+seg('ty','t',[['ريال سعودي','ريال سعودي'],['درهم إماراتي','درهم إماراتي'],['جنيه سوداني','جنيه سوداني'],['kind','مواد أو عمل']]);seg('hw','h',[['1','دفعة واحدة'],['2','دفعتان'],['3','3 دفعات'],['5','5 دفعات']]);
+const Q={'ريال سعودي':[100,200,500],'درهم إماراتي':[100,200,500],'جنيه سوداني':[100000,200000,300000]};
+const quick=()=>{const q=Q[val('t')];all('#qk label').forEach(e=>e.remove());$('qk').hidden=$('hw').hidden=!q;$('al').textContent=q?'أو اكتب مبلغاً آخر':'ما الذي تقدّمه؟';$('amt').inputMode=q?'numeric':'text';if(q)seg('qk','a',q.map(v=>[v,nf(v)]),-1)};
+const num=s=>Number(s.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[,٬\s]/g,''));
+const build=()=>{const t=val('t'),k=t==='kind',nm=$('nm').value.trim(),co=$('co').value.trim(),a=k?$('amt').value.trim():num($('amt').value),h=+val('h')||1,ok=nm&&(k?a:a>0);
+const m=['السلام عليكم','أرغب في المساهمة في بناء مدرسة منى الحلاوين الثانوية.',`الاسم: ${nm||'........'}`,co&&`بلد الإقامة: ${co}`,k?`المساهمة: ${a||'........'}`:`المبلغ: ${a>0?nf(a):'........'} ${t}`,!k&&(h>1?`السداد: ${h===2?'دفعتان':h+' دفعات'}${a>0?`، نحو ${nf(Math.ceil(a/h))} للدفعة`:''}`:'السداد: دفعة واحدة')].filter(Boolean).join('\n');$('msg').textContent=m;$('wa').href='https://wa.me/?text='+encodeURIComponent(m);if(ok)$('er').hidden=true;return ok};
+const need=()=>{if(build())return true;$('er').textContent=!$('nm').value.trim()?'اكتب اسمك أولاً.':val('t')==='kind'?'اكتب ما تقدّمه.':'اختر مبلغاً أو اكتبه بالأرقام.';$('er').hidden=false;($('nm').value.trim()?$('amt'):$('nm')).focus();return false};
+const keep=()=>{try{sessionStorage.nafeer=JSON.stringify({nm:$('nm').value,co:$('co').value,amt:$('amt').value,t:val('t'),h:val('h')})}catch{}};
+$('f').addEventListener('input',e=>{if(e.target.name==='t'){$('amt').value='';quick()}if(e.target.name==='a')$('amt').value=nf(+e.target.value);if(e.target.id==='amt')all('[name=a]').forEach(r=>r.checked=+r.value===num($('amt').value));build();keep()});$('f').addEventListener('submit',e=>{e.preventDefault();need()});
+$('wa').addEventListener('click',e=>{if(!need())e.preventDefault()});$('cp').addEventListener('click',async()=>{if(!need())return;try{await navigator.clipboard.writeText($('msg').textContent);$('cp').textContent='نُسخت'}catch{getSelection().selectAllChildren($('msg'));$('cp').textContent='حُدّد النص، انسخه'}setTimeout(()=>$('cp').textContent='نسخ',2500)});
+try{const o=JSON.parse(sessionStorage.nafeer||'null');if(o){$('nm').value=o.nm;$('co').value=o.co;all('[name=t],[name=h]').forEach(r=>r.checked=r.value===o[r.name]);quick();$('amt').value=o.amt}else quick()}catch{quick()}build();
+/* routes */
+const route=()=>{const V=all('[data-view]'),h=location.hash.slice(1),v=V.some(x=>x.dataset.view===h)?h:'home';V.forEach(x=>x.hidden=x.dataset.view!==v);all('.tabs a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)};addEventListener('hashchange',route);route();
 })();
-</script>
-</body></html>
+</script></body></html>
